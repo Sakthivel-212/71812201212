@@ -1,0 +1,16 @@
+{
+  "name": "71812201212",
+  "version": "1.0.0",
+  "description": "A simple HTTP URL Shortener Microservice with custom logging, analytics, and expiry handling.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "geoip-lite": "^1.4.10"
+  }
+}
